@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "protocol": "student_transformer_v1",
+    "student_source_sha256": "b3ed31369dfd1f6831ea25449843aaa5ccf4ee59e8128d5137d94ff05761e7fe",
+    "format": {
+      "version": 1,
+      "record": [
+        "value",
+        "dot"
+      ]
+    },
+    "model": {
+      "vocab_size": 35,
+      "max_length": 48,
+      "d_model": 64,
+      "num_heads": 4,
+      "num_layers": 2,
+      "d_ff": 128
+    },
+    "steps": 300,
+    "seed": 3230,
+    "torch": "2.15.0+cu134",
+    "numpy": "2.5.5",
+    "python": "3.14.10",
+    "device": "cpu",
+    "threads": 2,
+    "sources": {
+      "format_runtime.py": "af1334c12a131e757711e4515336a158d5d1036fa74421a2fddf3643a0b4dc9c",
+      "format_spec.py": "8846e68c66f5a092f19bdf1d0c9b33732dc6302fb116804bfcc817bab031bf13",
+      "spec.py": "838543edaf77c547a6c549a95df4fb5b35cb2058838d0e6162433fc639a9fe60",
+      "models.py": "11539f3c98e4fc252d6f2663e0e175f00d4eeb54da1eff1537c1b3236f021580",
+      "data.py": "f1d1c222d15adb66837478df23238e6fc0531352c1193db73d6a239163d4d4f6",
+      "format_cache.py": "a98f1f18665559825ea5ba1e71b2f835b04ce447b3131e4aca8de15cd43cf097",
+      "loading.py": "9e09623f92200a2262e01dc742052e8ba415c1d79d0d791d96131812a9366c3e",
+      "transformer_checks.py": "71133aa5e0f05053aa1612f3db78005518a11212685d38ce81c02d91d59a58f2"
+    }
+  },
+  "training": {
+    "steps": 300,
+    "seed": 3230,
+    "data_seed": 3230,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "parameters": 74659,
+    "initial_state_sha256": "071fbb15c7514194bd4805a791ffb4c5a5573ec1750b96ef83c3ee431f59a08e",
+    "semantic_stream_sha256": "c1e09efcba60e78b413fa594e7f5a664738e85553ed187c60b58c2a360353d19",
+    "input_tokens": 857452,
+    "supervised_tokens": 252960,
+    "train_seconds": 8.22793079999974,
+    "loss_history": [
+      {
+        "step": 50,
+        "loss": 1.1270711421966553
+      },
+      {
+        "step": 100,
+        "loss": 0.8591193556785583
+      },
+      {
+        "step": 150,
+        "loss": 0.6789352893829346
+      },
+      {
+        "step": 200,
+        "loss": 0.6474085450172424
+      },
+      {
+        "step": 250,
+        "loss": 0.5706089735031128
+      },
+      {
+        "step": 300,
+        "loss": 0.5592076182365417
+      }
+    ]
+  },
+  "weights_sha256": "4efb4d50d51e73e39d56c5751336c734be895535cdb2679ddae3482f3be83c7d"
+}

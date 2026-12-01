@@ -1,0 +1,253 @@
+{
+  "schema": "csci3230_a3_result_v5",
+  "official": false,
+  "interfaces_only": false,
+  "tests": [
+    {
+      "name": "cnn.interface",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "parameters": 186538
+      },
+      "seconds": 0.3681
+    },
+    {
+      "name": "transformer.interface",
+      "status": "PASS",
+      "points": 0,
+      "max_points": 0,
+      "detail": {
+        "parameters": 74659
+      },
+      "seconds": 0.007
+    },
+    {
+      "name": "cnn.invariance_1",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "max_abs_logit_error": 9.5367431640625e-07,
+        "prediction_agreement": 1.0,
+        "weights": "submitted"
+      },
+      "seconds": 0.0351
+    },
+    {
+      "name": "cnn.invariance_2",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "max_abs_logit_error": 1.430511474609375e-06,
+        "prediction_agreement": 1.0,
+        "weights": "submitted"
+      },
+      "seconds": 0.5339
+    },
+    {
+      "name": "cnn.invariance_3",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "max_abs_logit_error": 7.450580596923828e-09,
+        "prediction_agreement": 1.0,
+        "weights": "fresh initialization"
+      },
+      "seconds": 0.0363
+    },
+    {
+      "name": "cnn.invariance_4",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "max_abs_logit_error": 7.450580596923828e-09,
+        "prediction_agreement": 1.0,
+        "weights": "fresh initialization"
+      },
+      "seconds": 0.0353
+    },
+    {
+      "name": "cnn.accuracy",
+      "status": "PASS",
+      "points": 25.0,
+      "max_points": 25,
+      "detail": {
+        "accuracy": 0.904,
+        "samples": 1000,
+        "split": "validation",
+        "translated": true,
+        "eligible": true
+      },
+      "seconds": 1.6162
+    },
+    {
+      "name": "transformer.attention_output",
+      "status": "PASS",
+      "points": 4,
+      "max_points": 4,
+      "detail": {
+        "cases": 4
+      },
+      "seconds": 0.0022
+    },
+    {
+      "name": "transformer.attention_weights",
+      "status": "PASS",
+      "points": 3,
+      "max_points": 3,
+      "detail": {},
+      "seconds": 0.0009
+    },
+    {
+      "name": "transformer.attention_gradient",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {},
+      "seconds": 0.0166
+    },
+    {
+      "name": "transformer.causal_mask",
+      "status": "PASS",
+      "points": 4,
+      "max_points": 4,
+      "detail": {},
+      "seconds": 0.0001
+    },
+    {
+      "name": "transformer.target_alignment",
+      "status": "PASS",
+      "points": 4,
+      "max_points": 4,
+      "detail": {},
+      "seconds": 0.0015
+    },
+    {
+      "name": "transformer.future_independence",
+      "status": "PASS",
+      "points": 0,
+      "max_points": 0,
+      "detail": {},
+      "seconds": 0.0026
+    },
+    {
+      "name": "transformer.format",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "version": 1,
+        "record": [
+          "index",
+          "key",
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "transformer.performance",
+      "status": "PASS",
+      "points": 20.0,
+      "max_points": 20,
+      "detail": {
+        "format": {
+          "version": 1,
+          "record": [
+            "index",
+            "key",
+            "value"
+          ]
+        },
+        "student_source_sha256": "b3ed31369dfd1f6831ea25449843aaa5ccf4ee59e8128d5137d94ff05761e7fe",
+        "cache_key": "2665da44880a2bfd73a50f6319ea4a2b08a461ef2d0e432eb06138996a99d251",
+        "training_cache_hit": true,
+        "metrics_cache_hit": true,
+        "training": {
+          "steps": 300,
+          "seed": 3230,
+          "data_seed": 3230,
+          "batch_size": 128,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "parameters": 74659,
+          "initial_state_sha256": "071fbb15c7514194bd4805a791ffb4c5a5573ec1750b96ef83c3ee431f59a08e",
+          "semantic_stream_sha256": "c1e09efcba60e78b413fa594e7f5a664738e85553ed187c60b58c2a360353d19",
+          "input_tokens": 964732,
+          "supervised_tokens": 360240,
+          "train_seconds": 9.15156399999978,
+          "loss_history": [
+            {
+              "step": 50,
+              "loss": 1.8776394128799438
+            },
+            {
+              "step": 100,
+              "loss": 1.424307107925415
+            },
+            {
+              "step": 150,
+              "loss": 0.897218644618988
+            },
+            {
+              "step": 200,
+              "loss": 0.5090710520744324
+            },
+            {
+              "step": 250,
+              "loss": 0.2172679603099823
+            },
+            {
+              "step": 300,
+              "loss": 0.025870082899928093
+            }
+          ]
+        },
+        "metrics": {
+          "accuracy": 0.982421875,
+          "strict_response_accuracy": 0.982421875,
+          "value_sequence_accuracy": 0.982421875,
+          "value_token_accuracy": 0.9937194696441033,
+          "syntax_accuracy": 1.0,
+          "samples": 512,
+          "seed": 2326,
+          "split": "validation",
+          "by_query_count": {
+            "2": {
+              "samples": 233,
+              "strict_response_accuracy": 0.9871244635193133,
+              "value_sequence_accuracy": 0.9871244635193133
+            },
+            "3": {
+              "samples": 149,
+              "strict_response_accuracy": 0.9865771812080537,
+              "value_sequence_accuracy": 0.9865771812080537
+            },
+            "4": {
+              "samples": 130,
+              "strict_response_accuracy": 0.9692307692307692,
+              "value_sequence_accuracy": 0.9692307692307692
+            }
+          },
+          "evaluation_seconds": 0.4382097999987309
+        }
+      }
+    }
+  ],
+  "score": 95.0,
+  "points_evaluated": 95,
+  "seconds": 6.0012,
+  "ok": true,
+  "worker_log_tail": "",
+  "needs_retry": false,
+  "automated_max_points": 95,
+  "manual_analysis_max_points": 5,
+  "timeouts": {
+    "correctness_seconds": 300,
+    "format_seconds": 300
+  }
+}

@@ -1,4 +1,4 @@
 {
-  "cnn": "",
-  "transformer": ""
+  "cnn": "yes",
+  "transformer": "yes"
 }

@@ -16,15 +16,24 @@ def scaled_dot_product_attention(q,k,v,allowed_mask=None):
     Support float32/float64, autograd and the device of q. Do not detach tensors.
     """
     # TODO: replace the identity-attention placeholder with scaled attention.
-    b,h,t,d=q.shape
-    weights=torch.eye(t,dtype=q.dtype,device=q.device).expand(b,h,t,t)
-    return weights@v,weights
+    d = q.size(-1)
+    scores = torch.matmul(q, k.transpose(-2, -1)) / math.sqrt(d)
 
+    if allowed_mask is not None:
+        mask = allowed_mask.to(device=q.device, dtype=torch.bool)
+        # mask [T,T] broadcasts to [B,H,T,T]
+        scores = scores.masked_fill(~mask, torch.finfo(scores.dtype).min)
+
+    weights = torch.softmax(scores, dim=-1)
+    context = torch.matmul(weights, v)
+    return context, weights
 
 def make_causal_mask(sequence_length,device):
     """Return bool [T,T]; a query may attend to itself and earlier positions."""
     # TODO: this all-allowed mask is an intentionally incorrect placeholder.
-    return torch.ones(sequence_length,sequence_length,dtype=torch.bool,device=device)
+    return torch.tril(
+        torch.ones(sequence_length, sequence_length, dtype=torch.bool, device=device)
+    )
 
 
 def prepare_inputs_and_targets(tokens):
@@ -35,7 +44,9 @@ def prepare_inputs_and_targets(tokens):
     Context, query keys and right padding do not contribute to the loss.
     """
     # TODO: the target below is intentionally NOT shifted correctly.
-    inputs=tokens[:,:-1]
-    targets=tokens[:,:-1]
-    mask=(inputs==SEP).cumsum(1).bool() & (tokens[:,1:]!=PAD)
-    return inputs,targets,mask
+    tokens = tokens.to(dtype=torch.long)
+    inputs = tokens[:, :-1]
+    targets = tokens[:, 1:]
+
+    loss_mask = (inputs == SEP).cumsum(dim=1).bool() & (targets != PAD)
+    return inputs, targets, loss_mask

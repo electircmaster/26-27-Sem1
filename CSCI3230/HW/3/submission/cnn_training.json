@@ -1,0 +1,61 @@
+{
+  "task": "cnn",
+  "seed": 3230,
+  "device": "cuda",
+  "smoke": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6395270467948914,
+      "validation_accuracy": 0.8445
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.372441058177948,
+      "validation_accuracy": 0.8203
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.31759221992492676,
+      "validation_accuracy": 0.8659
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2897080470085144,
+      "validation_accuracy": 0.8608
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.26677432372570037,
+      "validation_accuracy": 0.7853
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.2517728805541992,
+      "validation_accuracy": 0.8256
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.23809756240367888,
+      "validation_accuracy": 0.8382
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.22539637345790864,
+      "validation_accuracy": 0.9
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.21299850060462952,
+      "validation_accuracy": 0.8859
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.20696513221263885,
+      "validation_accuracy": 0.6467
+    }
+  ],
+  "elapsed_seconds": 225.57494300000008,
+  "selected_epoch": 8,
+  "checkpoint_selection": "best validation accuracy"
+}

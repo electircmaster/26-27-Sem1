@@ -1,0 +1,36 @@
+{
+  "profile": {
+    "samples": 512,
+    "seed": 2026,
+    "split": "validation"
+  },
+  "metrics": {
+    "accuracy": 0.115234375,
+    "strict_response_accuracy": 0.115234375,
+    "value_sequence_accuracy": 0.115234375,
+    "value_token_accuracy": 0.3464788732394366,
+    "syntax_accuracy": 1.0,
+    "samples": 512,
+    "seed": 2026,
+    "split": "validation",
+    "by_query_count": {
+      "2": {
+        "samples": 236,
+        "strict_response_accuracy": 0.22033898305084745,
+        "value_sequence_accuracy": 0.22033898305084745
+      },
+      "3": {
+        "samples": 156,
+        "strict_response_accuracy": 0.038461538461538464,
+        "value_sequence_accuracy": 0.038461538461538464
+      },
+      "4": {
+        "samples": 120,
+        "strict_response_accuracy": 0.008333333333333333,
+        "value_sequence_accuracy": 0.008333333333333333
+      }
+    },
+    "evaluation_seconds": 0.31034939999972266
+  },
+  "sha256": "bc231aefb996868dbe156e765f144156b8bef2c7f8205ab370894b19aa070935"
+}

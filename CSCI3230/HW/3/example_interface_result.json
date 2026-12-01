@@ -1,0 +1,51 @@
+{
+  "schema": "csci3230_a3_result_v5",
+  "official": false,
+  "interfaces_only": true,
+  "tests": [
+    {
+      "name": "cnn.interface",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "parameters": 20490
+      },
+      "seconds": 0.3993
+    },
+    {
+      "name": "transformer.interface",
+      "status": "PASS",
+      "points": 0,
+      "max_points": 0,
+      "detail": {
+        "parameters": 74659
+      },
+      "seconds": 0.0076
+    },
+    {
+      "name": "transformer.format",
+      "status": "PASS",
+      "points": 5,
+      "max_points": 5,
+      "detail": {
+        "version": 1,
+        "record": [
+          "value"
+        ]
+      }
+    }
+  ],
+  "score": 10,
+  "points_evaluated": 10,
+  "seconds": 33.122,
+  "ok": true,
+  "worker_log_tail": "",
+  "needs_retry": false,
+  "automated_max_points": 95,
+  "manual_analysis_max_points": 5,
+  "timeouts": {
+    "correctness_seconds": 300,
+    "format_seconds": 300
+  }
+}

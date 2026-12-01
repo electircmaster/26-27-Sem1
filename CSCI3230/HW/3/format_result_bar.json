@@ -1,0 +1,161 @@
+{
+  "format": {
+    "version": 1,
+    "record": [
+      "value",
+      "dot"
+    ]
+  },
+  "student_source_sha256": "b3ed31369dfd1f6831ea25449843aaa5ccf4ee59e8128d5137d94ff05761e7fe",
+  "cache_key": "50678c22ebccb08db284dd434883c8d4032d148bf31be2cd6a3958938e68941e",
+  "training_cache_hit": true,
+  "metrics_cache_hit": false,
+  "training": {
+    "steps": 300,
+    "seed": 3230,
+    "data_seed": 3230,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "parameters": 74659,
+    "initial_state_sha256": "071fbb15c7514194bd4805a791ffb4c5a5573ec1750b96ef83c3ee431f59a08e",
+    "semantic_stream_sha256": "c1e09efcba60e78b413fa594e7f5a664738e85553ed187c60b58c2a360353d19",
+    "input_tokens": 857452,
+    "supervised_tokens": 252960,
+    "train_seconds": 8.22793079999974,
+    "loss_history": [
+      {
+        "step": 50,
+        "loss": 1.1270711421966553
+      },
+      {
+        "step": 100,
+        "loss": 0.8591193556785583
+      },
+      {
+        "step": 150,
+        "loss": 0.6789352893829346
+      },
+      {
+        "step": 200,
+        "loss": 0.6474085450172424
+      },
+      {
+        "step": 250,
+        "loss": 0.5706089735031128
+      },
+      {
+        "step": 300,
+        "loss": 0.5592076182365417
+      }
+    ]
+  },
+  "metrics": {
+    "accuracy": 0.115234375,
+    "strict_response_accuracy": 0.115234375,
+    "value_sequence_accuracy": 0.115234375,
+    "value_token_accuracy": 0.3464788732394366,
+    "syntax_accuracy": 1.0,
+    "samples": 512,
+    "seed": 2026,
+    "split": "validation",
+    "by_query_count": {
+      "2": {
+        "samples": 236,
+        "strict_response_accuracy": 0.22033898305084745,
+        "value_sequence_accuracy": 0.22033898305084745
+      },
+      "3": {
+        "samples": 156,
+        "strict_response_accuracy": 0.038461538461538464,
+        "value_sequence_accuracy": 0.038461538461538464
+      },
+      "4": {
+        "samples": 120,
+        "strict_response_accuracy": 0.008333333333333333,
+        "value_sequence_accuracy": 0.008333333333333333
+      }
+    },
+    "evaluation_seconds": 0.31034939999972266
+  },
+  "baseline": {
+    "format": {
+      "version": 1,
+      "record": [
+        "value"
+      ]
+    },
+    "student_source_sha256": "b3ed31369dfd1f6831ea25449843aaa5ccf4ee59e8128d5137d94ff05761e7fe",
+    "cache_key": "39d95305bb1dd2269bdf154d9018e4b8265a77fc05dbcb8efd45661034c5cb04",
+    "training_cache_hit": true,
+    "metrics_cache_hit": true,
+    "training": {
+      "steps": 300,
+      "seed": 3230,
+      "data_seed": 3230,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "parameters": 74659,
+      "initial_state_sha256": "071fbb15c7514194bd4805a791ffb4c5a5573ec1750b96ef83c3ee431f59a08e",
+      "semantic_stream_sha256": "c1e09efcba60e78b413fa594e7f5a664738e85553ed187c60b58c2a360353d19",
+      "input_tokens": 750172,
+      "supervised_tokens": 145680,
+      "train_seconds": 7.0631084999999985,
+      "loss_history": [
+        {
+          "step": 50,
+          "loss": 1.8229353427886963
+        },
+        {
+          "step": 100,
+          "loss": 1.3135247230529785
+        },
+        {
+          "step": 150,
+          "loss": 1.0142567157745361
+        },
+        {
+          "step": 200,
+          "loss": 1.0396400690078735
+        },
+        {
+          "step": 250,
+          "loss": 0.9031379222869873
+        },
+        {
+          "step": 300,
+          "loss": 0.9115900993347168
+        }
+      ]
+    },
+    "metrics": {
+      "accuracy": 0.134765625,
+      "strict_response_accuracy": 0.134765625,
+      "value_sequence_accuracy": 0.134765625,
+      "value_token_accuracy": 0.3267605633802817,
+      "syntax_accuracy": 1.0,
+      "samples": 512,
+      "seed": 2026,
+      "split": "validation",
+      "by_query_count": {
+        "2": {
+          "samples": 236,
+          "strict_response_accuracy": 0.24152542372881355,
+          "value_sequence_accuracy": 0.24152542372881355
+        },
+        "3": {
+          "samples": 156,
+          "strict_response_accuracy": 0.07692307692307693,
+          "value_sequence_accuracy": 0.07692307692307693
+        },
+        "4": {
+          "samples": 120,
+          "strict_response_accuracy": 0.0,
+          "value_sequence_accuracy": 0.0
+        }
+      },
+      "evaluation_seconds": 0.20322360000000117
+    }
+  }
+}
